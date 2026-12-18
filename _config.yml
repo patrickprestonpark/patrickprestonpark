@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # Options: "default", "air", "sunrise", "mint", "dirt", "contrast"
+site_theme               : "contrast" # Options: "default", "air", "sunrise", "mint", "dirt", "contrast"
 title                    : "Patrick Park"
 title_separator          : "-"
 name                     : &name "Patrick Park"
